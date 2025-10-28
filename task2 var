@@ -1,0 +1,33 @@
+name="obed"
+age=20
+height=167
+weight=55
+city="tirunelveli"
+is_student=False
+mark=598
+pi=3.14
+school_name="Andrews"
+print(type (name))
+print(type (age))
+print(type (height))
+print(type (weight))
+print(type (city))
+print(type (is_student))
+my_number=10
+print(type (my_number))
+my_text="hello"
+print(type (my_text))
+
+print(name)
+print(age)
+print(height)
+print(weight)
+print(city)
+print(is_student)
+print(mark)
+print(pi)
+print(school_name)
+print(my_number)
+print(my_text)
+
+      
